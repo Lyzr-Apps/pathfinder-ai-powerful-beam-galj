@@ -1,0 +1,150 @@
+{
+  "agent_name": "Career Advisor Agent",
+  "agent_id": "69995ef0a63b170a3b81704f",
+  "description": "Analyzes student profile (education, skills, interests, industry preference), researches current job market demand and learning resources via web, and generates a structured career advisory report including top 3 career paths with match explanations, skill gap analysis with difficulty ratings, week-by-week 3\u20136 month learning roadmap with specific course links (Coursera, Udemy, free resources), suggested projects, recommended certifications, and placement preparation tips.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "profile_summary": {
+      "education_level": "string",
+      "skills": [
+        "string"
+      ],
+      "interests": [
+        "string"
+      ],
+      "preferred_industry": "string",
+      "summary_text": "string"
+    },
+    "career_paths": [
+      {
+        "path_name": "string",
+        "match_percentage": "number",
+        "explanation": "string",
+        "required_skills": [
+          "string"
+        ],
+        "avg_salary_range": "string",
+        "demand_level": "string"
+      }
+    ],
+    "skill_gap_analysis": [
+      {
+        "skill_name": "string",
+        "current_level": "number",
+        "required_level": "number",
+        "difficulty": "string",
+        "priority": "string"
+      }
+    ],
+    "learning_roadmap": [
+      {
+        "week": "string",
+        "milestone": "string",
+        "course_name": "string",
+        "platform": "string",
+        "course_url": "string",
+        "is_free": "boolean",
+        "difficulty": "string"
+      }
+    ],
+    "suggested_projects": [
+      {
+        "title": "string",
+        "description": "string",
+        "relevant_skills": [
+          "string"
+        ],
+        "complexity": "string"
+      }
+    ],
+    "certifications": [
+      {
+        "cert_name": "string",
+        "provider": "string",
+        "estimated_time": "string",
+        "cost": "string",
+        "relevance": "string"
+      }
+    ],
+    "final_advice": {
+      "placement_tips": [
+        "string"
+      ],
+      "motivation_message": "string",
+      "next_immediate_step": "string"
+    }
+  },
+  "example_response": {
+    "profile_summary": {
+      "education_level": "sample string",
+      "skills": [
+        "sample string"
+      ],
+      "interests": [
+        "sample string"
+      ],
+      "preferred_industry": "sample string",
+      "summary_text": "sample string"
+    },
+    "career_paths": [
+      {
+        "path_name": "sample string",
+        "match_percentage": 0,
+        "explanation": "sample string",
+        "required_skills": [
+          "sample string"
+        ],
+        "avg_salary_range": "sample string",
+        "demand_level": "sample string"
+      }
+    ],
+    "skill_gap_analysis": [
+      {
+        "skill_name": "sample string",
+        "current_level": 0,
+        "required_level": 0,
+        "difficulty": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "learning_roadmap": [
+      {
+        "week": "sample string",
+        "milestone": "sample string",
+        "course_name": "sample string",
+        "platform": "sample string",
+        "course_url": "sample string",
+        "is_free": false,
+        "difficulty": "sample string"
+      }
+    ],
+    "suggested_projects": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "relevant_skills": [
+          "sample string"
+        ],
+        "complexity": "sample string"
+      }
+    ],
+    "certifications": [
+      {
+        "cert_name": "sample string",
+        "provider": "sample string",
+        "estimated_time": "sample string",
+        "cost": "sample string",
+        "relevance": "sample string"
+      }
+    ],
+    "final_advice": {
+      "placement_tips": [
+        "sample string"
+      ],
+      "motivation_message": "sample string",
+      "next_immediate_step": "sample string"
+    }
+  }
+}

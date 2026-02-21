@@ -1,0 +1,35 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Student Profile Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "career_advisor_agent",
+      "type": "Agent",
+      "label": "Career Advisor Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69995ef0a63b170a3b81704f",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Career Advisory Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "career_advisor_agent"
+    },
+    {
+      "source": "career_advisor_agent",
+      "target": "output_node"
+    }
+  ]
+}

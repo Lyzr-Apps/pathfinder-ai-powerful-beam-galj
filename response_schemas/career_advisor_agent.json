@@ -1,0 +1,115 @@
+{
+  "agent_name": "Career Advisor Agent",
+  "agent_id": "69995ef0a63b170a3b81704f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "provider": "perplexity",
+  "model": "sonar-pro",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "profile_summary": {
+        "type": "object",
+        "properties": {
+          "education_level": { "type": "string" },
+          "skills": { "type": "array", "items": { "type": "string" } },
+          "interests": { "type": "array", "items": { "type": "string" } },
+          "preferred_industry": { "type": "string" },
+          "summary_text": { "type": "string" }
+        },
+        "required": ["education_level", "skills", "interests", "preferred_industry", "summary_text"],
+        "additionalProperties": false
+      },
+      "career_paths": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "path_name": { "type": "string" },
+            "match_percentage": { "type": "number" },
+            "explanation": { "type": "string" },
+            "required_skills": { "type": "array", "items": { "type": "string" } },
+            "avg_salary_range": { "type": "string" },
+            "demand_level": { "type": "string" }
+          },
+          "required": ["path_name", "match_percentage", "explanation", "required_skills", "avg_salary_range", "demand_level"],
+          "additionalProperties": false
+        }
+      },
+      "skill_gap_analysis": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "skill_name": { "type": "string" },
+            "current_level": { "type": "number" },
+            "required_level": { "type": "number" },
+            "difficulty": { "type": "string" },
+            "priority": { "type": "string" }
+          },
+          "required": ["skill_name", "current_level", "required_level", "difficulty", "priority"],
+          "additionalProperties": false
+        }
+      },
+      "learning_roadmap": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "week": { "type": "string" },
+            "milestone": { "type": "string" },
+            "course_name": { "type": "string" },
+            "platform": { "type": "string" },
+            "course_url": { "type": "string" },
+            "is_free": { "type": "boolean" },
+            "difficulty": { "type": "string" }
+          },
+          "required": ["week", "milestone", "course_name", "platform", "course_url", "is_free", "difficulty"],
+          "additionalProperties": false
+        }
+      },
+      "suggested_projects": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": { "type": "string" },
+            "description": { "type": "string" },
+            "relevant_skills": { "type": "array", "items": { "type": "string" } },
+            "complexity": { "type": "string" }
+          },
+          "required": ["title", "description", "relevant_skills", "complexity"],
+          "additionalProperties": false
+        }
+      },
+      "certifications": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "cert_name": { "type": "string" },
+            "provider": { "type": "string" },
+            "estimated_time": { "type": "string" },
+            "cost": { "type": "string" },
+            "relevance": { "type": "string" }
+          },
+          "required": ["cert_name", "provider", "estimated_time", "cost", "relevance"],
+          "additionalProperties": false
+        }
+      },
+      "final_advice": {
+        "type": "object",
+        "properties": {
+          "placement_tips": { "type": "array", "items": { "type": "string" } },
+          "motivation_message": { "type": "string" },
+          "next_immediate_step": { "type": "string" }
+        },
+        "required": ["placement_tips", "motivation_message", "next_immediate_step"],
+        "additionalProperties": false
+      }
+    },
+    "required": ["profile_summary", "career_paths", "skill_gap_analysis", "learning_roadmap", "suggested_projects", "certifications", "final_advice"],
+    "additionalProperties": false
+  }
+}

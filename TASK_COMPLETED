@@ -1,0 +1,14 @@
+PathFinder AI — Career Path Advisor
+Build completed: 2026-02-21
+
+Agent: Career Advisor Agent (ID: 69995ef0a63b170a3b81704f)
+Provider: Perplexity (sonar-pro)
+Type: JSON response agent
+
+Files created/modified:
+- workflow.json
+- workflow_state.json
+- response_schemas/career_advisor_agent.json
+- app/globals.css (Emerald theme)
+- app/page.tsx (Complete UI)
+- app/layout.tsx (Updated metadata)
